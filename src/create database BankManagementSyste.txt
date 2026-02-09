@@ -1,0 +1,30 @@
+create database BankManagementSystem;
+use BankManagementSystem;
+
+create table Singup(FormNo varchar(30), Name varchar(30), Surname varchar(30), DOB varchar(30), Gender varchar(30), Email varchar(60), MaritalStatus varchar(30), Address varchar(60), State varchar(30), City varchar(30), Pincode varchar(30));
+select * from Singup;
+
+create table SingupTwo(FormNo varchar(30), Regligion varchar(30), Category varchar(30), Incom varchar(30), Eductaion varchar(30), Occuption varchar(60), Addhar varchar(30), Pan varchar(60), SeniorCitizen varchar(30), ExistingAccount varchar(30));
+select * from Singuptwo;
+
+create table Singupthree(FormNo varchar(30),AccountType varchar(40),CardNumber varchar(30),Pin varchar(30),Facility varchar(200));
+select * from Singupthree
+
+create table login(FormNo varchar(30),CardNumber varchar(50),Pin varchar(30));
+select * from login
+
+create table Bank(
+    Pin varchar(10),
+    Date varchar(50),
+    Type varchar(20),
+    Amount varchar(20));
+
+select * from Bank;
+
+
+
+
+
+
+
+
